@@ -1,0 +1,16 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Secrets
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+## OS
+.DS_Store
+desktop.ini
+Thumbs.db
